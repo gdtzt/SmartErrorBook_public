@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.smart.errorbook.ui.home.DashboardFragment"
+        android:label="首页"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_review"
+        android:name="com.smart.errorbook.ui.home.ReviewFragment"
+        android:label="复习"
+        tools:layout="@layout/fragment_review" />
+
+    <fragment
+        android:id="@+id/navigation_notebook"
+        android:name="com.smart.errorbook.ui.home.NotebookFragment"
+        android:label="错题本"
+        tools:layout="@layout/fragment_notebook" />
+
+    <fragment
+        android:id="@+id/navigation_stats"
+        android:name="com.smart.errorbook.ui.home.StatsFragment"
+        android:label="统计"
+        tools:layout="@layout/fragment_stats" />
+
+    <action
+        android:id="@+id/action_dashboard_to_camera"
+        app:destination="@id/cameraActivity" />
+
+    <action
+        android:id="@+id/action_dashboard_to_review"
+        app:destination="@id/navigation_review" />
+
+    <activity
+        android:id="@+id/cameraActivity"
+        android:name="com.smart.errorbook.ui.camera.CameraActivity"
+        android:label="拍照" />
+
+    <activity
+        android:id="@+id/cropActivity"
+        android:name="com.smart.errorbook.ui.crop.CropActivity"
+        android:label="裁剪" />
+
+    <activity
+        android:id="@+id/previewActivity"
+        android:name="com.smart.errorbook.ui.preview.PreviewActivity"
+        android:label="预览" />
+</navigation>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SmartErrorBook</string>
+    <string name="title_dashboard">首页</string>
+    <string name="title_review">复习</string>
+    <string name="title_notebook">错题本</string>
+    <string name="title_stats">统计</string>
+</resources>

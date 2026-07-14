@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable name="imagePath" type="String"/>
+    </data>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/iv_preview"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="fitCenter"/>
+
+            <Button
+                android:id="@+id/btn_extract_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="提取文字"
+                android:layout_marginTop="16dp"/>
+
+            <EditText
+                android:id="@+id/et_content"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:hint="题目内容"
+                android:layout_marginTop="16dp"/>
+
+            <EditText
+                android:id="@+id/et_correct_answer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="正确答案"
+                android:layout_marginTop="8dp"/>
+
+            <EditText
+                android:id="@+id/et_user_answer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="我的答案"
+                android:layout_marginTop="8dp"/>
+
+            <EditText
+                android:id="@+id/et_analysis"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:hint="解析"
+                android:layout_marginTop="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp">
+
+                <Button
+                    android:id="@+id/btn_cancel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="取消"/>
+
+                <Button
+                    android:id="@+id/btn_save_question"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="保存"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</layout>
